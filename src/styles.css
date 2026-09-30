@@ -1,3 +1,9 @@
 body {
-  background-color: rebeccapurple;
+  background-color: #efeee7;
+}
+
+h1,
+p,
+button {
+  color: #605e51;
 }
