@@ -7,6 +7,8 @@ body {
   background-color: #efeee7;
   color: #605e51;
   font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
 }
 
 header {
@@ -33,10 +35,64 @@ button {
   background-color: #efeee7;
   color: #605e517d;
   font-family: "Inter", sans-serif;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 600;
 }
 
 button.active {
   color: #605e51;
+}
+
+#content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+  max-width: 800px;
+  margin: 50px auto;
+}
+
+h2 {
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+img {
+  max-width: 120%;
+  margin-top: 30px;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+li {
+  list-style: none;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+#description {
+  line-height: 1.5;
+  margin-bottom: 50px;
+}
+
+#description p {
+  margin-bottom: 1em;
+}
+
+#contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
 }

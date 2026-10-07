@@ -6,13 +6,13 @@ function loadMenu() {
   btns.forEach((b) => b.classList.remove("active"));
   menuBtn.classList.add("active");
 
-  const h1 = document.createElement("h1");
-  h1.textContent = "MENU";
+  const h2 = document.createElement("h2");
+  h2.textContent = "MENU";
 
   const starterDiv = document.createElement("div");
   starterDiv.className = "starters";
 
-  const starterTitle = document.createElement("h2");
+  const starterTitle = document.createElement("h3");
   starterTitle.textContent = "Starters";
 
   const starterList = document.createElement("ul");
@@ -30,7 +30,7 @@ function loadMenu() {
   const mainDiv = document.createElement("div");
   starterDiv.className = "mains";
 
-  const mainTitle = document.createElement("h2");
+  const mainTitle = document.createElement("h3");
   mainTitle.textContent = "Mains";
 
   const mainList = document.createElement("ul");
@@ -48,7 +48,7 @@ function loadMenu() {
   const dessertDiv = document.createElement("div");
   dessertDiv.className = "desserts";
 
-  const dessertTitle = document.createElement("h2");
+  const dessertTitle = document.createElement("h3");
   dessertTitle.textContent = "Desserts";
 
   const dessertList = document.createElement("ul");
@@ -61,7 +61,7 @@ function loadMenu() {
   dessertList.append(item7, item8);
   dessertDiv.append(dessertTitle, dessertList);
 
-  content.append(h1, starterDiv, mainDiv, dessertDiv);
+  content.append(h2, starterDiv, mainDiv, dessertDiv);
 }
 
 export { loadMenu };
