@@ -1,5 +1,10 @@
 function loadAbout() {
   const content = document.querySelector("#content");
+  const aboutBtn = document.querySelector("#about");
+
+  const btns = document.querySelectorAll("button");
+  btns.forEach((b) => b.classList.remove("active"));
+  aboutBtn.classList.add("active");
 
   const aboutDiv = document.createElement("div");
   aboutDiv.id = "about";

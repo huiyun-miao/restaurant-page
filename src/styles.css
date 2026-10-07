@@ -1,4 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
 body {
   background-color: #efeee7;
+  color: #605e51;
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 40px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.logo {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: bold;
+  font-style: italic;
+}
+
+button {
+  border: 0;
+  background-color: #efeee7;
+  color: #605e517d;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+button.active {
   color: #605e51;
 }

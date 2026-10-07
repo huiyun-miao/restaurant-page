@@ -1,5 +1,10 @@
 function loadMenu() {
   const content = document.querySelector("#content");
+  const menuBtn = document.querySelector("#menu");
+
+  const btns = document.querySelectorAll("button");
+  btns.forEach((b) => b.classList.remove("active"));
+  menuBtn.classList.add("active");
 
   const h1 = document.createElement("h1");
   h1.textContent = "MENU";
